@@ -1,0 +1,32 @@
+
+UL {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; LIST-STYLE-TYPE: none
+}
+LI {
+	BORDER-RIGHT: #808080 1px solid; 
+	PADDING-RIGHT: 5pt; 
+	BORDER-TOP: #808080 1px solid; 
+	PADDING-LEFT: 5pt; FLOAT: right; 
+	PADDING-BOTTOM: 5pt; 
+	BORDER-LEFT: #808080 1px solid; 
+	CURSOR: hand; 
+	PADDING-TOP: 5pt; 
+	BORDER-BOTTOM: medium none; 
+	HEIGHT: 22px; 
+	BACKGROUND-COLOR: #ccffff
+}
+LI.tab3 {
+	BORDER-BOTTOM: #9ccfff 1px solid; 
+	BACKGROUND-COLOR: #e6f2ff
+}
+LI.tab4 {
+	BORDER-BOTTOM: #808080 1px solid; 
+	BACKGROUND-COLOR: white
+}
+LI.btn {
+	BORDER-RIGHT: #002d96 1px solid; 
+	PADDING-RIGHT: 5pt; 
+	BORDER-TOP: #002d96 1px solid; 
+	PADDING-LEFT: 5pt; FONT-SIZE: 11pt; 
+	FILTER: progid:DXImageTransform.Microsoft.Gradient(GradientType=0, StartColorStr=#FFFFFF, EndColorStr=#9DBCEA); PADDING-BOTTOM: 5pt; BORDER-LEFT: #002d96 1px solid; CURSOR: hand; COLOR: black; PADDING-TOP: 5pt; BORDER-BOTTOM: #002d96 1px solid; BACKGROUND-COLOR: #9dbcea; TEXT-ALIGN: center
+}

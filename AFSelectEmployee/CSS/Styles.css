@@ -1,0 +1,393 @@
+
+/* -------------------------------- ↓       共用CSS      ↓ -------------------------------- */
+
+a:visited
+{
+	color: #243597;
+	text-decoration: none;
+	font-size: 12px;
+}
+
+a:link
+{
+	color: #0033FF;
+	text-decoration: none;
+	font-size: 12px;
+}
+
+a:hover
+{
+	color: #cc3300;
+	text-decoration: none;
+	font-size: 12px;
+}
+
+a.page:link
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #0033FF;
+	text-decoration: none;
+}
+
+a.page:visited
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #003333;
+	text-decoration: none;
+}
+
+a.page:hover
+{
+	font-family: Georgia, "Times New Roman" , Times, serif;
+	font-size: 12px;
+	color: #0099FF;
+	text-decoration: none;
+}
+
+a.page:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #006699;
+	text-decoration: none;
+}
+
+.page
+{
+	font-family: "Courier New" , Courier, mono;
+	font-size: 12px;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
+body
+{
+	font-size: 12px;
+}
+
+/* -------------------------------- ↑       共用CSS      ↑ -------------------------------- */
+
+/* -****************************************************************************************- */
+/*  
+	  參考用基色：		 漸  層						 虛  線						 內  容
+	----------------------------------------------------------------------------------------
+	  橘    色： 		#FFCC33 					#FF6600						#FFFF99
+	  藍    色： 		#CBCBFE						#9F9FFD						#CBCBFE
+	  綠    色： 		#C9F79B						#339900						#C9F79B
+	  紅    色： 		#FFCCCC						#FF0033						#FFCCCC
+*/
+/* -****************************************************************************************- */
+
+/* --------------------------------- ↓ 自訂CSS (金黃色系) ↓ ------------------------------- */
+
+
+/* -------------------------------------- ↑ 自訂CSS ↑ ------------------------------------- */
+
+.Main_Color
+{
+	Color:#CBCBFE;
+}
+
+.Shadow_Font
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	height:70px;
+	font-weight: bold;
+	filter: Glow(Color=CBCBFE, Strength=5);
+	text-align:center;
+	vertical-align:middle;
+}
+
+.XLarge_Font
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	height:70px;
+	font-weight: bold;
+	text-align:center;
+	vertical-align:middle;
+}
+
+.Large_Title
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	height:20px;
+	font-size: 20px;
+	font-weight: bold;
+	color: #FFFFFF;
+	filter: Glow(Color=333333, Strength=2);
+}
+
+.Normal_Text
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+
+.Normal_Button
+{
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 12px;
+	text-align: center;
+	vertical-align: middle;
+}
+
+.Field_Name
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #003399;
+}
+
+.Underline_Field
+{
+	font-size: 12px;
+	color: #003366;
+	border-bottom-width: 1px;
+	border-bottom-style: dashed;
+	border-bottom-color: #666666;
+	border-top-style: none;
+	border-right-style: none;
+	border-left-style: none;
+}
+
+.Bold_Text
+{
+	font-size: 13px;
+	font-weight: bold;
+	filter: Shadow(Color=222222, Strength=2 ,direction = 135);
+	height:16pt;
+	letter-spacing: 2px;
+	vertical-align: text-bottom;
+}
+
+.Row_Title_Text
+{
+	font-size: 14px;
+	line-height: 20px;
+	letter-spacing: 3pt;
+	font-weight: normal;
+}
+
+.Font_Title_1
+{
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #333333;
+	line-height: 15pt;
+	padding-top: 3px;
+	letter-spacing: 1pt;
+}
+
+.Font_Title_2
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 15pt;
+	color: #996600;
+	padding-left: 2px;
+}
+
+.TD_Border_BG
+{
+	border-right: ##93B6FF 1px solid;
+	border-top: ##93B6FF 1px solid;
+	border-left: ##93B6FF 1px solid;
+	border-bottom: ##93B6FF 1px solid;
+	background-color: #CBCBFE;
+}
+
+.TD_Border_BG_2
+{
+	border-right: ##93B6FF 1px solid;
+	border-top: ##93B6FF 1px solid;
+	border-left: ##93B6FF 1px solid;
+	border-bottom: ##93B6FF 1px solid;
+	background-color: #BCBCDE;
+}
+
+
+.TD_Border
+{
+	border-right: #93B6FF 1px solid;
+	border-top: #93B6FF 1px solid;
+	border-left: #93B6FF 1px solid;
+	border-bottom: #93B6FF 1px solid;
+}
+
+.TD1
+{
+	background-color: #CBCBFE;
+}
+
+.TD1_H_0
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#ffffff', endColorStr='#CBCBFE', gradientType='0');
+	border-bottom-color: #9F9FFD;
+	border-bottom-style: dotted;
+	border-bottom-width: 1pt;
+}
+.TD1_H_1
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#CBCBFE', endColorStr='#ffffff', gradientType='0');
+	border-top-color: #9F9FFD;
+	border-top-style: dotted;
+	border-top-width: 1pt;
+}
+
+.TD1_V_0
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#ffffff', endColorStr='#CBCBFE', gradientType='1');
+	border-right-color: #9F9FFD;
+	border-right-style: dotted;
+	border: 1pt;
+}
+
+.TD1_V_1
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#CBCBFE', endColorStr='#ffffff', gradientType='1');
+	border-right-color: #9F9FFD;
+	border-right-style: dotted;
+	border: 1pt;
+}
+
+.TD2
+{
+	background-color: #BCBCDE;
+}
+
+.TD2_H_0
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#ffffff', endColorStr='#BCBCDE', gradientType='0');
+	border-bottom-color: #9F9FFD;
+	border-bottom-style: dotted;
+	border-bottom-width: 1pt;
+}
+
+.TD2_H_1
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#BCBCDE', endColorStr='#ffffff', gradientType='0');
+	border-top-color: #9F9FFD;
+	border-top-style: dotted;
+	border-top-width: 1pt;
+}
+
+.TD2_V_0
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#ffffff', endColorStr='#BCBCDE', gradientType='1');
+	border-right-color: #9F9FFD;
+	border-right-style: dotted;
+	border: 1pt;
+}
+
+.TD2_V_1
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#BCBCDE', endColorStr='#ffffff', gradientType='1');
+	border-right-color: #9F9FFD;
+	border-right-style: dotted;
+	border: 1pt;
+}
+
+.TD3
+{
+	background-color: #6666CC;
+}
+
+.TD3_H_0
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#ffffff', endColorStr='#6666CC', gradientType='0');
+	border-bottom-color: #9F9FFD;
+	border-bottom-style: dotted;
+	border-bottom-width: 1pt;
+}
+
+.TD3_H_1
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#6666CC', endColorStr='#ffffff', gradientType='0');
+	border-top-color: #9F9FFD;
+	border-top-style: dotted;
+	border-top-width: 1pt;
+}
+
+.TD3_V_0
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#ffffff', endColorStr='#6666CC', gradientType='1');
+	border-right-color: #9F9FFD;
+	border-right-style: dotted;
+	border: 1pt;
+}
+
+.TD3_V_1
+{
+	filter:progid:DXImageTransform.Microsoft.Gradient(startColorStr='#6666CC', endColorStr='#ffffff', gradientType='1');
+	border-right-color: #9F9FFD;
+	border-right-style: dotted;
+	border: 1pt;
+}
+
+.TD_Content
+{
+	background-color: #DDDDDD;
+}
+
+.TD_Content_Gray_1
+{
+	background-color: #CCCCCC;
+}
+
+.TD_Content_Gray_2
+{
+	background-color: #DDDDDD;
+}
+
+.TD_Content_Gray_3
+{
+	background-color: #EEEEEE;
+}
+
+.dgh
+{
+	border-right: 2px;
+	border-top: 2px;
+	font-weight: bold;
+	font-size: 12px;
+	border-left: 2px;
+	color: #000000;
+	border-bottom: 2px;
+	font-family: Verdana,sans-serif;
+	background-color: cornflowerblue;
+	text-align: center;
+}
+
+TABLE.datagrid
+{
+	border-right: #cbcbfe 1px solid;
+	border-top: #cbcbfe 1px solid;
+	font-size: 12px;
+	border-left: #cbcbfe 1px solid;
+	border-bottom: #cbcbfe 1px solid;
+	font-family: Verdana,sans-serif;
+	background-color: #cbcbfe;
+	text-align: center;
+}
+
+.Default_Button
+{
+	border-right: mediumslateblue 2px solid;
+	border-top: mediumslateblue 2px solid;
+	font-weight: bold;
+	font-size: 12px;
+	vertical-align: middle;
+	border-left: mediumslateblue 2px solid;
+	border-bottom: mediumslateblue 2px solid;
+	font-family: Verdana,sans-serif;
+	letter-spacing: 2px;
+	background-color: #cbcbfe;
+	text-align: center;
+}
+
+/* -------------------------------------- ↑ 自訂CSS ↑ ------------------------------------- */
+
+

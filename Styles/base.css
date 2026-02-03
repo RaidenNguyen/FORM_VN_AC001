@@ -1,0 +1,42 @@
+﻿BODY
+{
+	background-color: #ffffff;
+	font-family: Verdana, Arial, Sans-Serif;
+}
+
+TH
+{
+	font-size: 100%;
+	font-weight: bold;
+	background-color: #ffffff;
+	vertical-align: middle;
+	text-align: left;
+}
+
+UL
+{
+	list-style-position: outside;
+	list-style-type: disc;
+}
+
+TR
+{
+	font-size: 100%;
+	background-color: #ffffff;
+	vertical-align: middle;
+	text-align: left;
+}
+
+SAMP
+{
+	font-size: 100%;
+	font-family: Consolas, 'Courier New' , Arial;
+	color: blue;
+}
+
+
+DIV
+{
+	overflow: auto;
+}
+

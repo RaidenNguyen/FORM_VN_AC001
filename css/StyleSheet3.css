@@ -1,0 +1,123 @@
+﻿/*all*/
+body{
+	color:#000000;
+	padding:0px;
+	margin:0px;
+}
+td {
+	font-size: 11px;
+	color: #000000;
+}
+th {
+	font-size: 11px;
+	text-align:left;
+}
+
+
+p {
+	font-size: 11px;
+	color: #000000; 
+	text-decoration: none;
+	padding:0px;
+	margin: 3px;
+	font-weight: none;
+}
+A
+{
+	font-size: 11px;
+	color: #333399;
+}
+A:hover {
+	color: #C53334;
+}
+.info{
+	color: #990000;
+	font-weight: bold;
+}
+hr{
+	margin-left:50px;
+	size:1px;
+}
+INPUT.normal {
+	BORDER-TOP-WIDTH: 1px;
+	BORDER-TOP-COLOR: #ffffff; 
+	BORDER-LEFT-COLOR: #ffffff; 
+	BORDER-LEFT-WIDTH: 1px; 
+	PADDING-LEFT: 1px; 
+	FONT-SIZE: 11px; 
+	CURSOR: hand; 
+	COLOR: #000000; 
+	HEIGHT: 18px; 
+	BACKGROUND-COLOR: #e3f4fb
+}
+
+INPUT,TEXTAREA,SELECT{
+	BORDER-BOTTOM-COLOR: #bcbcde;
+	BORDER-BOTTOM-WIDTH: 1px;
+	BORDER-LEFT-COLOR: #bcbcde;
+	BORDER-LEFT-WIDTH: 1px;
+	BORDER-RIGHT-COLOR: #bcbcde;
+	BORDER-RIGHT-WIDTH: 1px;
+	BORDER-TOP-COLOR: #bcbcde;
+	BORDER-TOP-WIDTH: 1px;
+	COLOR: #000000;
+	CURSOR: hand;
+	FONT-SIZE: 11px;
+}
+.ptitle{
+	font-size:18px;
+	font-weight:bold;
+	text-decoration: none;
+	border-bottom:#878787 2px solid;
+	color:000000;
+	width:90%;
+	height:30px;
+	padding-top:5px;
+	margin:5px;
+}
+.Table_Line {
+	BACKGROUND-COLOR: #dae2e3;
+}
+.Table_Title {
+	FONT-WEIGHT: bold;
+	COLOR: #000000; 
+	BACKGROUND: url(../images/commbtn/tbg1.gif);
+	BACKGROUND-POSITION: left top;
+	BACKGROUND-REPEAT: repeat-x;
+	BACKGROUND-COLOR: #D9F2F7;
+	height:25px;
+	padding-left:20px;
+}
+.TD_Content {
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 11px; 
+	COLOR: #333633;
+	BACKGROUND-COLOR: #E8E8E8;
+}
+.TD_Bg {
+	font-size:11px;
+    	background-color:#F2F2F2;
+}
+
+.banner {
+	BORDER-RIGHT: medium none; 
+	BORDER-TOP: medium none; 
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 14pt; 
+	BORDER-LEFT: medium none; 
+	BORDER-BOTTOM: medium none; 
+	LETTER-SPACING: 5pt
+}
+.none {
+       color:#000000;
+}
+.Default_Button {
+	PADDING-RIGHT: 2px; 
+	PADDING-LEFT: 2px; FONT-SIZE: 10pt; 
+	FILTER: progid:DXImageTransform.Microsoft.Gradient(GradientType=0, StartColorStr=#ffffff, EndColorStr=#c0c0c0); 
+	CURSOR: hand; COLOR: black; 
+	PADDING-TOP: 2px;
+	
+	BACKGROUND-COLOR: #D4D0C8; 
+	TEXT-ALIGN: center;
+}
